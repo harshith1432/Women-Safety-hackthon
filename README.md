@@ -1,5 +1,7 @@
 # SheShield AI – Intelligent Women Safety Ecosystem
 
+[![CI](https://github.com/harshith1432/Women-Safety-hackthon/actions/workflows/ci.yml/badge.svg)](https://github.com/harshith1432/Women-Safety-hackthon/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) ![Python](https://img.shields.io/badge/python-3.12-blue.svg)
+
 ![SheShield AI Logo](https://img.shields.io/badge/Status-Production%20Ready-success) ![Kotlin](https://img.shields.io/badge/Mobile-Kotlin-purple) ![Python](https://img.shields.io/badge/Backend-Python%20Flask-blue) ![XGBoost](https://img.shields.io/badge/AI-XGBoost-orange)
 
 SheShield AI is a comprehensive, production-ready, AI-driven women's safety ecosystem. It goes beyond simple SOS apps by combining real-time machine learning risk assessment, offline-first capabilities, and an integrated Police Command Dashboard to ensure an instant, reliable, and bulletproof emergency response.
